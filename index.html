@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Document Chat</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="upload-container">
+      <h2>Upload Your Documents</h2>
+      <input id="file-upload" type="file" multiple />
+      <ul id="file-list"></ul>
+      <button id="process-button" disabled>Process Documents</button>
+    </div>
+
+    <div id="chat-container" class="hidden">
+      <div id="chat-history"></div>
+      <form id="chat-form">
+        <input id="chat-input" placeholder="Ask something..." />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
